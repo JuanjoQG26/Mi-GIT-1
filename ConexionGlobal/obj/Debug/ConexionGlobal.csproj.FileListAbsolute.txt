@@ -1,0 +1,29 @@
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\bin\Debug\ConexionGlobal.exe.config
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\bin\Debug\ConexionGlobal.exe
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\bin\Debug\ConexionGlobal.pdb
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\obj\Debug\ConexionGlobal.csproj.AssemblyReference.cache
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\obj\Debug\ConexionGlobal.TxtInfo.resources
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\obj\Debug\ConexionGlobal.Properties.Resources.resources
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\obj\Debug\ConexionGlobal.csproj.GenerateResource.cache
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\obj\Debug\ConexionGlobal.csproj.CoreCompileInputs.cache
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\obj\Debug\ConexionGlobal.exe
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\obj\Debug\ConexionGlobal.pdb
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionGlobal\obj\Debug\ConexionGlobal.exe.config
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\bin\Debug\ConexionGlobal.exe.config
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\bin\Debug\ConexionGlobal.exe
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\bin\Debug\ConexionGlobal.pdb
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.csproj.AssemblyReference.cache
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.exe.config
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.Login.resources
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.Properties.Resources.resources
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.csproj.GenerateResource.cache
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.csproj.CoreCompileInputs.cache
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.exe
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.pdb
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.Menu.resources
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.ConsultarEstudiante.resources
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.ConsultarNotasE.resources
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.AgregarEstudiante.resources
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.ModificarEstudiante.resources
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.EliminarEstudiante.resources
+C:\Users\Juan José\Documents\Ensayo\ConexionGlobal\obj\Debug\ConexionGlobal.AgregarNotas.resources

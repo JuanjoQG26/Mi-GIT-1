@@ -1,0 +1,8 @@
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionBD\bin\Debug\ConexionBD.exe.config
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionBD\bin\Debug\ConexionBD.exe
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionBD\bin\Debug\ConexionBD.pdb
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionBD\obj\Debug\ConexionBD.csproj.AssemblyReference.cache
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionBD\obj\Debug\ConexionBD.csproj.CoreCompileInputs.cache
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionBD\obj\Debug\ConexionBD.exe
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionBD\obj\Debug\ConexionBD.pdb
+C:\Users\Juan José\OneDrive\Documentos\Universidad\Cuarto Semestre\Programacion de Software\ConexionBD\obj\Debug\ConexionBD.exe.config
